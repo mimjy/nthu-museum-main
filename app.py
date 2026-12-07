@@ -39,10 +39,9 @@ tz = timezone(timedelta(hours=8))
 
 # --- 3. 展區資料定義 ---
 ZONES = {
-    1: {"title": "家學與知交：學者之脈，文人之風", "desc": "一窺『學霸家族』深厚的文化底蘊，感受兼容理性與感性的家庭氛圍。", "url": "https://nthumuseum.wixsite.com/yukawa-hideki/%E5%AE%B6%E5%AD%B8%E8%88%87%E7%9F%A5%E4%BA%A4"},
-    2: {"title": "性情中的湯川：以詩書觀宇宙", "desc": "看湯川秀樹如何將對『時間、物質與能量』的科學觀察寫進詩歌裡。", "url": "https://nthumuseum.wixsite.com/yukawa-hideki/%E6%80%A7%E6%83%85%E4%B8%AD%E7%9A%84%E6%B9%AF%E5%B7%9D"},
-    3: {"title": "入世的湯川：以和平為志業", "desc": "反思科學家的社會責任，感受物理學家對人類社會的深切關懷。", "url": "https://nthumuseum.wixsite.com/yukawa-hideki/%E5%85%A5%E4%B8%96%E7%9A%84%E6%B9%AF%E5%B7%9D"},
-    4: {"title": "清大與原子能", "desc": "重返和平用途歷史現場，見證清大原子科學的傳承與蛻變。", "url": "https://nthumuseum.wixsite.com/yukawa-hideki/%E5%8E%9F%E5%AD%90%E8%83%BD%E5%92%8C%E5%B9%B3%E7%94%A8%E9%80%94"}
+    1: {"title": "單元一｜1895‧乙未．「中國現代化」的啟動", "desc": "從《馬關條約》看清朝如何走向變法，以及政治變動如何重塑近代東亞的局勢。", "url": "https://museum.site.nthu.edu.tw/p/412-1153-23157.php?Lang=zh-tw"},
+    2: {"title": "單元二｜1911‧辛亥．中華民國誕生", "desc": "走進辛亥革命的現場，看人們如何在帝制走向終結之際，探索共和的可能。", "url": "https://museum.site.nthu.edu.tw/p/412-1153-23157.php?Lang=zh-tw"},
+    3: {"title": "單元三", "desc": "循著《馬關條約》與辛亥革命留下的線索，看日本統治下的臺灣人如何在東亞變局中開拓自己的道路。", "url": "https://museum.site.nthu.edu.tw/p/412-1153-23157.php?Lang=zh-tw"}
 }
 
 # --- 4. Flex Message 生成器 ---
